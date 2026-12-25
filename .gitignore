@@ -1,0 +1,12 @@
+.idea/
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+*.keystore
+*.jks
+*.p12
+
+__pycache__/
+.test-output/
